@@ -10,7 +10,7 @@ body{
     align-items:center;
     height: 100vh;
     width: 100vw;
-    background-color:antiquewhite;
+    background-color:rgb(98, 163, 216);
 }
 
 .container{
@@ -19,7 +19,6 @@ body{
     border-radius:10px;
     width:400px;
 }
-
 
 .top{
     display:flex;
@@ -76,7 +75,19 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
-    margin-bottom:20px ;
+    margin-bottom:6px ;
     font-size: x-large;
     font-weight: bolder;
+}
+
+.heads{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color: rgb(255, 0, 132);
+    margin-top: 10px; ;
+    margin-bottom:30px ;
+    font-size:xx-small;
+    font-weight: bolder;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
 }
